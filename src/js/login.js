@@ -45,7 +45,7 @@ const manejarSplash = () => {
   setTimeout(() => {
     splash.classList.add("splash-hidden");
     setTimeout(() => splash.remove(), 800);
-  }, 2000);
+  }, 500);
 };
 //Es la primera vez?
 if (!localStorage.getItem("loaderPresentado")) {
