@@ -128,3 +128,17 @@ function translateError(msg) {
 }
 //4.ESCUCHADORES DE EVENTOS
 loginForm.addEventListener("submit", handleLogin);
+
+//BOTON AUTOCOMPLETAR CUENTA DEMO
+const btnDemo = document.getElementById("btnDemo");
+
+btnDemo.addEventListener("click", () => {
+  document.getElementById("email").value = "example@correo.com";
+  document.getElementById("password").value = "12345678";
+
+  btnDemo.disabled = true;
+  btnDemo.classList.replace("btn-outline-primary", "btn-success");
+  btnDemo.textContent = "Cuenta demo lista";
+
+  btnLogin.focus();
+});
